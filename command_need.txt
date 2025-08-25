@@ -1,0 +1,26 @@
+
+
+# Generate migration file based on model changes
+
+alembic revision --autogenerate -m "update users table"
+alembic upgrade head
+
+
+# Apply changes to DB
+create a table
+alembic revision --autogenerate -m "create users table"
+alembic upgrade head
+
+
+2. Generate a migration
+
+Run this in terminal:
+
+alembic revision --autogenerate -m "remove is_superuser from users"
+alembic upgrade head
+
+rollback
+ alembic downgrade base
+
+ alembic init alembic
+
